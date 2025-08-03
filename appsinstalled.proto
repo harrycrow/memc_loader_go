@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package appsinstalled;
+
+option go_package = "memc_loader_go/appsinstalled";
+
+message UserApps {
+  double lat = 1;
+  double lon = 2;
+  repeated int32 apps = 3;
+} 
